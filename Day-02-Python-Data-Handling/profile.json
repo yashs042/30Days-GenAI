@@ -1,0 +1,13 @@
+{
+    "name": "yash",
+    "branch": "AI & DS",
+    "year": 2027,
+    "skills": [
+        "Java",
+        "C++",
+        "Python",
+        "SQL"
+    ],
+    "career": "IT",
+    "goal": "GenAI"
+}
